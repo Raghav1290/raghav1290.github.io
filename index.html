@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raghav Sharma – Full-Stack Developer</title>
+  <meta name="description" content="Full-stack developer specialising in AI automation, Python, C#/.NET, and AWS. Based in Christchurch, New Zealand." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">RS</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#education" class="mob-link">Education</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting reveal-up">Hi, I'm</p>
+      <h1 class="hero-name reveal-up">Raghav Sharma</h1>
+      <div class="hero-role reveal-up">
+        <span class="role-prefix">I build </span>
+        <span class="type-wrap">
+          <span id="typeText" class="type-text"></span><span class="cursor">|</span>
+        </span>
+      </div>
+      <p class="hero-sub reveal-up">
+        Full-stack developer · AI &amp; Automation · Christchurch, NZ<br/>
+        Open work rights · Completing Master of Applied Computing (Jul 2026)
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-socials reveal-up">
+        <a href="mailto:get2raghavsharma@gmail.com" title="Email" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/raghav-sharma-a75966173" target="_blank" rel="noopener" title="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" title="GitHub" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">About Me</div>
+      <h2 class="section-title reveal-up">Building production software<br/>that actually ships.</h2>
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>
+            Full-stack developer who shipped production AI automation into a live commercial platform within 5 months — replacing manual reporting workflows with LLM-driven pipelines and <strong>cutting processing time by 70%</strong>.
+          </p>
+          <p>
+            Experienced in Python, C#/.NET (ASP.NET MVC), REST APIs, and AWS across agile teams in New Zealand and India. I care about clean architecture, measurable outcomes, and writing code that doesn't create problems for the next engineer.
+          </p>
+          <p>
+            Based in Christchurch · Open work rights · Currently completing a <strong>Master of Applied Computing</strong> at Lincoln University (July 2026).
+          </p>
+          <a href="mailto:get2raghavsharma@gmail.com" class="btn btn-primary">Let's work together →</a>
+        </div>
+        <div class="about-stats reveal-right">
+          <div class="stat-card">
+            <span class="stat-num">70%</span>
+            <span class="stat-label">Reduction in processing time via AI pipelines</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">5×</span>
+            <span class="stat-label">Platform scale achieved without added headcount</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">20+</span>
+            <span class="stat-label">Production defects resolved within SLA</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Sprint commitment rate — zero-extension delivery</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal-up">Technical Skills</div>
+      <h2 class="section-title reveal-up">My toolkit</h2>
+      <div class="skills-grid">
+        <div class="skill-group reveal-up">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="tag">Python</span>
+            <span class="tag">C#</span>
+            <span class="tag">Go</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Dart</span>
+            <span class="tag">C++</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+        <div class="skill-group reveal-up" style="--delay:0.1s">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Frameworks</h3>
+          <div class="skill-tags">
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">.NET</span>
+            <span class="tag">React.js</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">Flutter</span>
+          </div>
+        </div>
+        <div class="skill-group reveal-up" style="--delay:0.2s">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Databases</h3>
+          <div class="skill-tags">
+            <span class="tag">SQL Server</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">DynamoDB</span>
+          </div>
+        </div>
+        <div class="skill-group reveal-up" style="--delay:0.3s">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>Cloud &amp; Tools</h3>
+          <div class="skill-tags">
+            <span class="tag">AWS EC2</span>
+            <span class="tag">AWS S3</span>
+            <span class="tag">AWS RDS</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Postman</span>
+          </div>
+        </div>
+        <div class="skill-group reveal-up" style="--delay:0.4s">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+          </div>
+          <h3>Practices</h3>
+          <div class="skill-tags">
+            <span class="tag">Agile / Scrum</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">REST API Design</span>
+            <span class="tag">Unit Testing</span>
+            <span class="tag">Code Review</span>
+          </div>
+        </div>
+        <div class="skill-group reveal-up certifications-group" style="--delay:0.5s">
+          <div class="skill-group-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <h3>Certifications</h3>
+          <div class="cert-list">
+            <div class="cert-item">
+              <span class="cert-badge aws">AWS</span>
+              <span>AWS Certified Cloud Practitioner (CLF-C02)</span>
+            </div>
+            <div class="cert-item">
+              <span class="cert-badge ibm">IBM</span>
+              <span>IBM Cloud Application Developer · 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">Experience</div>
+      <h2 class="section-title reveal-up">Where I've worked</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Developer – AI &amp; Automation</h3>
+                <div class="timeline-company">Wingman · Christchurch, NZ</div>
+              </div>
+              <span class="timeline-date">Feb 2026 – Jun 2026</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Architected automated Python data pipelines that replaced a fully manual reporting system, <strong>cutting generation time by 70%</strong> and enabling the platform to scale to 5× the client base without adding headcount.</li>
+              <li>Built an automated data ingestion module that reduced new-client onboarding time <strong>from days to under one hour</strong>.</li>
+              <li>Designed ETL pipelines that reduced data errors surfaced in QA by <strong>60%</strong> and improved downstream report accuracy.</li>
+              <li>Integrated LLM-based text generation into a production reporting pipeline, reducing analyst turnaround <strong>from several hours to under two minutes</strong>.</li>
+              <li>Built a natural-language query interface over a live client dataset, enabling non-technical users to self-serve complex data queries.</li>
+              <li>Co-designed system architecture for a complete workflow transition from manual to fully automated delivery across five successive commercial milestones.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">Python</span>
+              <span class="tag tag-sm">LLM APIs</span>
+              <span class="tag tag-sm">ETL</span>
+              <span class="tag tag-sm">Data Pipelines</span>
+              <span class="tag tag-sm">AI Automation</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left" style="--delay:0.15s">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Software Developer</h3>
+                <div class="timeline-company">Incedo Technologies Ltd. · India</div>
+              </div>
+              <span class="timeline-date">Jan 2024 – Oct 2024</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Reduced page load times by <strong>30%</strong> across three client-facing web applications by profiling and resolving rendering bottlenecks in ASP.NET MVC and React.js.</li>
+              <li>Elevated code quality for a 15+ member engineering team by owning structured GitHub pull request reviews each sprint, catching <strong>3–5 logic or security issues per cycle</strong>.</li>
+              <li>Maintained a <strong>100% sprint commitment rate</strong> across all assigned agile cycles, contributing to a zero-extension delivery track record.</li>
+              <li>Resolved 20+ production defects within SLA, resulting in <strong>zero rollbacks</strong> during the engagement.</li>
+            </ul>
+            <div class="timeline-tags">
+              <span class="tag tag-sm">ASP.NET MVC</span>
+              <span class="tag tag-sm">React.js</span>
+              <span class="tag tag-sm">C#</span>
+              <span class="tag tag-sm">Agile</span>
+              <span class="tag tag-sm">Code Review</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal-up">Projects</div>
+      <h2 class="section-title reveal-up">Things I've built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal-up">
+          <div class="project-num">01</div>
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3 class="project-title">InternLink</h3>
+          <p class="project-year">2025</p>
+          <p class="project-desc">
+            Multi-role web platform with separate student and employer workflows, admin approval logic, and full REST API layer. Live deployment on PythonAnywhere with feature-branch git strategy and pull request reviews.
+          </p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Flask</span>
+            <span class="tag tag-sm">MySQL</span>
+            <span class="tag tag-sm">REST API</span>
+            <span class="tag tag-sm">PythonAnywhere</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay:0.1s">
+          <div class="project-num">02</div>
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3 class="project-title">Selwyn Ticketing System</h3>
+          <p class="project-year">2025</p>
+          <p class="project-desc">
+            Real-time seat booking and event management platform with concurrent availability checking, session-based authentication, and an admin dashboard. Handles the full booking lifecycle from discovery through confirmed reservation.
+          </p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Flask</span>
+            <span class="tag tag-sm">MySQL</span>
+            <span class="tag tag-sm">Real-time</span>
+            <span class="tag tag-sm">Auth</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal-up" style="--delay:0.2s">
+          <div class="project-num">03</div>
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3 class="project-title">ParkAlert</h3>
+          <p class="project-year">2022</p>
+          <p class="project-desc">
+            Cross-platform mobile app with live geolocation, user-submitted incident reporting, and real-time push notification delivery to subscribed users. Demonstrates cloud data synchronisation and mobile CI/CD deployment.
+          </p>
+          <div class="project-tags">
+            <span class="tag tag-sm">Flutter</span>
+            <span class="tag tag-sm">Dart</span>
+            <span class="tag tag-sm">Firebase</span>
+            <span class="tag tag-sm">Real-time DB</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-label reveal-up">Education</div>
+      <h2 class="section-title reveal-up">Academic background</h2>
+      <div class="edu-grid">
+        <div class="edu-card reveal-left">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="edu-body">
+            <h3>Master of Applied Computing</h3>
+            <div class="edu-school">Lincoln University · Christchurch, New Zealand</div>
+            <div class="edu-year">
+              <span class="badge-current">In Progress</span>
+              Expected July 2026
+            </div>
+          </div>
+        </div>
+        <div class="edu-card reveal-right">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          </div>
+          <div class="edu-body">
+            <h3>Bachelor of Computer Science &amp; Engineering</h3>
+            <div class="edu-school">Chandigarh University · India</div>
+            <div class="edu-year">2019 – 2023</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-label reveal-up">Contact</div>
+      <h2 class="section-title reveal-up">Let's connect</h2>
+      <p class="contact-sub reveal-up">Open to full-time roles, contract work, and collaborations in New Zealand.</p>
+      <div class="contact-grid">
+        <a href="mailto:get2raghavsharma@gmail.com" class="contact-card reveal-up">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">get2raghavsharma@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:0212884297" class="contact-card reveal-up" style="--delay:0.1s">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">021 288 4297</div>
+          </div>
+        </a>
+        <a href="https://linkedin.com/in/raghav-sharma-a75966173" target="_blank" rel="noopener" class="contact-card reveal-up" style="--delay:0.2s">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">LinkedIn</div>
+            <div class="contact-value">raghav-sharma-a75966173</div>
+          </div>
+        </a>
+        <div class="contact-card reveal-up" style="--delay:0.3s; cursor:default;">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Christchurch, New Zealand</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Raghav Sharma · Built with HTML, CSS &amp; JS · Deployed on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
