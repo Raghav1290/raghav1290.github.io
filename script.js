@@ -24,10 +24,10 @@ document.querySelectorAll('.mob-link').forEach(link => {
 
 // Typing effect
 const phrases = [
-  'AI-powered pipelines.',
-  'full-stack web apps.',
+  'full-stack .NET apps.',
+  'LLM-powered pipelines.',
   'RESTful APIs.',
-  'things that scale.',
+  'AI developer tools.',
 ];
 
 let phraseIndex = 0;

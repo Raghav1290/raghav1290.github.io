@@ -704,6 +704,12 @@ h1, h2, h3 { font-family: 'Poppins', sans-serif; line-height: 1.2; }
   flex: 1;
 }
 
+.project-desc a {
+  color: var(--primary, #6c63ff);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
 .project-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
 
 /* ===== EDUCATION ===== */
